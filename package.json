@@ -1,0 +1,52 @@
+{
+  "name": "wait-for-it",
+  "version": "3.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Split subtitles on the reveal, right in your browser.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "build": "npm run check && vite build && node scripts/standalone.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:touch": "node tests/touch.mjs",
+    "test:start": "node tests/start.mjs",
+    "test:nudge": "node tests/nudge.mjs",
+    "test:first": "node tests/first-run.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "test:site": "node tests/served.mjs",
+    "test:fixtures": "node tests/fixtures.mjs",
+    "test:large": "node tests/large.mjs",
+    "test:archive": "node tests/archive.mjs",
+    "test:advanced": "node tests/advanced.mjs && node tests/edits.mjs && node tests/drop.mjs && node tests/layout.mjs",
+    "test:audio": "node --import tsx tests/measure.ts",
+    "format": "prettier --write src tests scripts vite.config.ts index.html",
+    "test:all": "npm run build && npm test && node tests/suite.mjs",
+    "samples": "node scripts/render-samples.mjs --reuse",
+    "samples:mars": "node scripts/render-mars.mjs",
+    "covers": "node scripts/render-cover.mjs",
+    "pages": "npm run build && node scripts/prepare-pages.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "mediabunny": "1.66.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "axe-core": "4.14.1",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  }
+}

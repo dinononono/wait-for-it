@@ -1,0 +1,10 @@
+node_modules/
+dist/
+portable/
+test-results/
+package-lock.json
+public/
+
+
+docs/index.html
+docs/THIRD_PARTY.txt
