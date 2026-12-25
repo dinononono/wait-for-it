@@ -1,0 +1,5 @@
+docs/index.html linguist-generated=true
+docs/THIRD_PARTY.txt linguist-generated=true
+*.mp4 binary
+*.jpg binary
+*.srt text eol=lf
